@@ -153,8 +153,10 @@
         },
         "keepalive": {
           "type": "integer",
-          "title": "Keep-alive interval",
+          "title": "Keep-alive interval (s)",
           "default": 60,
+          "minimum": 5,
+          "maximum": 65535,
           "propertyOrder": 3
         },
         "auth": {
@@ -270,7 +272,7 @@
       "MQTT connection": "Соединение с MQTT брокером",
       "Broker address": "Адрес брокера",
       "Port": "Порт",
-      "Keep-alive interval": "Интервал отправки keep-alive сообщений",
+      "Keep-alive interval (s)": "Интервал отправки keep-alive сообщений (с)",
       "Use username+password authentication": "Использовать аутентификацию по имени пользователя и паролю",
       "Username": "Имя пользователя",
       "Password": "Пароль",
